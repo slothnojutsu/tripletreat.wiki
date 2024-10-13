@@ -7,11 +7,11 @@ Welcome to the tripletreat wiki!
 **Project details**: 
 To-Do List:
 ```1. Download and explore the MovieLens dataset.```
-```1. Preprocess data: handle missing values, encode categorical features, normalize data.```
-```1. Implement demographic filtering: analyze movie trends within user demographics.```
-```1. Build a content-based filtering model using genres, tags, and descriptions.```
-```1. Implement collaborative filtering with user-item ratings and matrix factorization.```
-```1. Integrate all methods into a hybrid recommendation system.```
-```1. Evaluate model performance using appropriate metrics (e.g., precision, recall).```
-```1. Visualize and report findings.```
+```2. Preprocess data: handle missing values, encode categorical features, normalize data.```
+```4. Implement demographic filtering: analyze movie trends within user demographics.```
+```5. Build a content-based filtering model using genres, tags, and descriptions.```
+```6. Implement collaborative filtering with user-item ratings and matrix factorization.```
+```7. Integrate all methods into a hybrid recommendation system.```
+```8. Evaluate model performance using appropriate metrics (e.g., precision, recall).```
+```9. Visualize and report findings.```
 **References**:Getting Started with a Movie Recommendation System by Ibtesam Ahmed

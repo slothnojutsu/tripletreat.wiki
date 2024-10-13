@@ -18,14 +18,14 @@ The purpose of this dataset is to support research on recommendation systems, al
 The dataset is regularly updated, and previous versions are not archived, but stable download links ensure consistent access for research and development.
 
 **Project details**: 
-``1. Download and perform data exploration on the MovieLens dataset to understand its structure.``
-``2. Data wrangling: Handle missing values, encode categorical features (e.g., genres), and normalize the data.``
-``3. Implement demographic filtering by analyzing movie trends and preferences within different user demographics.``
-``4. Build a content-based filtering model using movie attributes such as genres, tags, and descriptions.``
-``5. Develop collaborative filtering models by breaking down the ratings matrix to uncover hidden patterns.``
-``6. Integrate all approaches into a hybrid recommendation system that combines collaborative and content-based filtering.``
-``7. Evaluate model performance using appropriate metrics like precision, recall, and RMSE.``
-``8. Visualize results and report findings, highlighting insights from the recommendation models.``
+1. Download and perform data exploration on the MovieLens dataset to understand its structure.
+2. Data wrangling: Handle missing values, encode categorical features (e.g., genres), and normalize the data.
+3. Implement demographic filtering by analyzing movie trends and preferences within different user demographics.
+4. Build a content-based filtering model using movie attributes such as genres, tags, and descriptions.
+5. Develop collaborative filtering models by breaking down the ratings matrix to uncover hidden patterns.
+6. Integrate all approaches into a hybrid recommendation system that combines collaborative and content-based filtering.
+7. Evaluate model performance using appropriate metrics like precision, recall, and RMSE.
+8. Visualize results and report findings, highlighting insights from the recommendation models.
 
 **References**:Getting Started with a Movie Recommendation System by Ibtesam Ahmed
  (https://www.kaggle.com/code/ibtesama/getting-started-with-a-movie-recommendation-system/notebook#The-Age-of-Recommender-Systems)

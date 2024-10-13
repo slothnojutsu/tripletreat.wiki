@@ -7,6 +7,15 @@ Welcome to the triplethreat wiki!
 **Project description**: The goal of this project is to try and predict what the user might enjoy based on titles they might have seen using demographic, content and collaborative filtering such as country, genres and tags. 
 
 **Dataset**: movielens dataset https://grouplens.org/datasets/movielens/latest/
+Small version (size: 1 MB), contains 100,000 ratings and 3,600 tag applications applied to 9,000 movies by 600 users. Provided by GroupLens Research, a research lab at the University of Minnesota, which specializes in studying recommender systems. 
+# Key Features:
+Ratings: User-provided ratings on a 1-5 star scale, representing the degree to which a user enjoyed a movie.
+Tags: User-applied labels that provide additional context about movies, such as themes, genres, or moods.
+Movies: Information about the movies, including titles and metadata like genres and release dates.
+Users: Anonymized user information to allow for personalized recommendation modeling.
+# Purpose:
+The purpose of this dataset is to support research on recommendation systems, allowing experimentation with collaborative filtering, content-based filtering, and hybrid models. This small version is ideal for educational purposes and projects like ours, focusing on recommendation techniques within a manageable size.
+The dataset is regularly updated, and previous versions are not archived, but stable download links ensure consistent access for research and development.
 
 **Project details**: 
 ``1. Download and perform data exploration on the MovieLens dataset to understand its structure.``

@@ -10,10 +10,10 @@ Theresa Katele (tkatele@angelo.edu), Aicha Ndir (andir@angelo.edu), Seoyoung Jun
 The goal of this project is to try and predict what the user might enjoy based on titles they might have seen using demographic, content and collaborative filtering such as country, genres and tags. 
 
 # Dataset: 
-Netflix Movies and TV Shows
-(size: 3.4 MB), contains about 9,000 titles.
-IMDB movie Dataset 
-(size: (438.1 kB) contains the top 1000 movies and tv shows. 
+The Netflix Movies and TV Shows dataset is 3.4 MB in size and contains around 9,000 titles. Its features include the title, director, cast, country, release year, rating, duration, genre, description, and date added. It was likely sourced from Netflix or a third-party aggregator, with the purpose of analyzing Netflix content and predicting user preferences.
+
+The IMDB Movie dataset is 438.1 kB and includes the top 1,000 movies and TV shows. It features information such as the title, rating, genre, director, cast, year, country, duration, and plot. Provided by IMDB, this dataset is used to analyze top-rated movies and predict ratings based on the available features.
+
 ### Key Features:
 Ratings: User-provided ratings on a 1-5 star scale, representing the degree to which a user enjoyed a movie.
 Tags: User-applied labels that provide additional context about movies, such as themes, genres, or moods.

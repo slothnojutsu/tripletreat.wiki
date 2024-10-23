@@ -10,8 +10,10 @@ Theresa Katele (tkatele@angelo.edu), Aicha Ndir (andir@angelo.edu), Seoyoung Jun
 The goal of this project is to try and predict what the user might enjoy based on titles they might have seen using demographic, content and collaborative filtering such as country, genres and tags. 
 
 # Dataset: 
-movielens dataset https://grouplens.org/datasets/movielens/latest/
-Small version (size: 1 MB), contains 100,000 ratings and 3,600 tag applications applied to 9,000 movies by 600 users. Provided by GroupLens Research, a research lab at the University of Minnesota, which specializes in studying recommender systems. 
+Netflix Movies and TV Shows
+(size: 3.4 MB), contains about 9,000 titles.
+IMDB movie Dataset 
+(size: (438.1 kB) contains the top 1000 movies and tv shows. 
 ### Key Features:
 Ratings: User-provided ratings on a 1-5 star scale, representing the degree to which a user enjoyed a movie.
 Tags: User-applied labels that provide additional context about movies, such as themes, genres, or moods.

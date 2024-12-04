@@ -12,21 +12,22 @@ The goal of this project is to analyze trends and predict success metrics for sh
 # Dataset
 Source: Kaggle website: https://www.kaggle.com/datasets/anujagrwl16/top-rated-movie-list-from-tmdb?resource=download&select=movies.csv this dataset includes metadata for shows and movies, such as title, release date, popularity, and user ratings. The data was initially collected for research and analysis of media trends, providing numerical and categorical features for exploratory and predictive tasks.
 
-Key Features:
-> > Numerical:
-> popularity: A measure of the show's overall popularity.
-> vote_average: Average user rating on a numeric scale.
-> vote_count: Number of user votes or ratings.
-> Categorical:
-> name: Title of the show.
-> first_air_date: Release date (to be transformed into a year for analysis).
-> overview: A textual summary of the show (can be used for optional NLP-based insights).
+### Key Features:
+Numerical:
+* popularity: A measure of the show's overall popularity.
+* vote_average: Average user rating on a numeric scale.
+* vote_count: Number of user votes or ratings.
+
+Categorical:
+* name: Title of the show.
+* first_air_date: Release date (to be transformed into a year for analysis).
+* overview: A textual summary of the show (can be used for optional NLP-based insights).
 
 Dataset Location:
 Hosted in the /datasets folder of the project’s GitHub repository.
 Optionally, a backup link will be provided via Google Drive.
 
-The IMDB Movie dataset is 438.1 kB and includes the top 1,000 movies and TV shows. It features information such as the title, rating, genre, director, cast, year, country, duration, and plot. Provided by IMDB, this dataset is used to analyze top-rated movies and predict ratings based on the available features.
+The TMDB Movie dataset is 1.38 MB and includes 4064 movies. It features information such as the title, rating, genre, director, cast, year, country, duration, and plot. Provided by IMDB, this dataset is used to analyze top-rated movies and predict ratings based on the available features.
 
 ### Key Features
 Ratings: User-provided ratings on a 1-5 star scale, representing the degree to which a user enjoyed a movie.
@@ -39,7 +40,7 @@ To explore and predict popularity, ratings, and other success indicators of show
 # Project details
 Key Objectives:
 1. Exploratory Data Analysis:
-Analyze the distribution of popularity, vote_average, and vote_count.
+* Analyze the distribution of popularity, vote_average, and vote_count.
 * Explore relationships between popularity, ratings, and user engagement metrics.
 * Derive and analyze trends based on first_air_date (transformed into release year).
 2. Regression Analysis:

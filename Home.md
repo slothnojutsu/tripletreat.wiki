@@ -1,38 +1,60 @@
 Welcome to the triplethreat wiki!
 
-# Project name: 
-Movie Recommendation System
+# Project name
+Analyzing Movie Trends and Success with TMDB Data
 
-# Team info: 
+# Team info
 Theresa Katele (tkatele@angelo.edu), Aicha Ndir (andir@angelo.edu), Seoyoung Jung (sysilove1526@gmail.com) 
 
-# Project description: 
-The goal of this project is to try and predict what the user might enjoy based on titles they might have seen using demographic, content and collaborative filtering such as country, genres and tags. 
+# Project description
+The goal of this project is to analyze trends and predict success metrics for shows using metadata from the provided dataset. By focusing on regression, classification, and clustering, this project will uncover insights into factors that influence popularity, ratings, and user engagement.
 
-# Dataset: 
-The Netflix Movies and TV Shows dataset is 3.4 MB in size and contains around 9,000 titles. Its features include the title, director, cast, country, release year, rating, duration, genre, description, and date added. It was likely sourced from Netflix or a third-party aggregator, with the purpose of analyzing Netflix content and predicting user preferences.
+# Dataset
+Source: Kaggle website: https://www.kaggle.com/datasets/anujagrwl16/top-rated-movie-list-from-tmdb?resource=download&select=movies.csv this dataset includes metadata for shows and movies, such as title, release date, popularity, and user ratings. The data was initially collected for research and analysis of media trends, providing numerical and categorical features for exploratory and predictive tasks.
+
+Key Features:
+> Numerical:
+> > popularity: A measure of the show's overall popularity.
+> > vote_average: Average user rating on a numeric scale.
+> > vote_count: Number of user votes or ratings.
+> Categorical:
+> > name: Title of the show.
+> > first_air_date: Release date (to be transformed into a year for analysis).
+> > overview: A textual summary of the show (can be used for optional NLP-based insights).
+
+Dataset Location:
+Hosted in the /datasets folder of the project’s GitHub repository.
+Optionally, a backup link will be provided via Google Drive.
 
 The IMDB Movie dataset is 438.1 kB and includes the top 1,000 movies and TV shows. It features information such as the title, rating, genre, director, cast, year, country, duration, and plot. Provided by IMDB, this dataset is used to analyze top-rated movies and predict ratings based on the available features.
 
-### Key Features:
+### Key Features
 Ratings: User-provided ratings on a 1-5 star scale, representing the degree to which a user enjoyed a movie.
 Tags: User-applied labels that provide additional context about movies, such as themes, genres, or moods.
 Movies: Information about the movies, including titles and metadata like genres and release dates.
 Users: Anonymized user information to allow for personalized recommendation modeling.
 ### Purpose:
-The purpose of this dataset is to support research on recommendation systems, allowing experimentation with collaborative filtering, content-based filtering, and hybrid models. This small version is ideal for educational purposes and projects like ours, focusing on recommendation techniques within a manageable size.
-The dataset is regularly updated, and previous versions are not archived, but stable download links ensure consistent access for research and development.
+To explore and predict popularity, ratings, and other success indicators of shows based on available metadata. This project avoids collaborative filtering and recommendation systems, focusing solely on regression, classification, and clustering as per class requirements.
 
-# Project details: 
-1. Download and perform data exploration on the MovieLens dataset to understand its structure.
-2. Data wrangling: Handle missing values, encode categorical features (e.g., genres), and normalize the data.
-3. Implement demographic filtering by analyzing movie trends and preferences within different user demographics.
-4. Build a content-based filtering model using movie attributes such as genres, tags, and descriptions.
-5. Develop collaborative filtering models by breaking down the ratings matrix to uncover hidden patterns.
-6. Integrate all approaches into a hybrid recommendation system that combines collaborative and content-based filtering.
-7. Evaluate model performance using appropriate metrics like precision, recall, and RMSE.
-8. Visualize results and report findings, highlighting insights from the recommendation models.
+# Project details
+Key Objectives:
+1. Exploratory Data Analysis:
+Analyze the distribution of popularity, vote_average, and vote_count.
+* Explore relationships between popularity, ratings, and user engagement metrics.
+* Derive and analyze trends based on first_air_date (transformed into release year).
+2. Regression Analysis:
+* Predict a show’s popularity based on features like vote_average, vote_count, and release year.
+* Apply both single-variable and multiple-variable regression models.
+3. Classification Tasks:
+* Categorize shows into tiers of success (e.g., "High," "Moderate," "Low") based on thresholds in popularity or ratings.
+* Use supervised learning models such as Decision Trees or K-Nearest Neighbors.
+4. Clustering Analysis:
+* Group shows into clusters based on features like ratings, popularity, and release year using K-Means clustering.
+* Visualize clusters to uncover patterns and trends.
+5. Performance Evaluation:
+* Evaluate regression and classification models using metrics such as RMSE, precision, recall, and accuracy.
+* Apply cross-validation techniques and bootstrap methods to ensure robustness.
 
-# References:
+# References
 Getting Started with a Movie Recommendation System by Ibtesam Ahmed
 (https://www.kaggle.com/code/ibtesama/getting-started-with-a-movie-recommendation-system/notebook#The-Age-of-Recommender-Systems)

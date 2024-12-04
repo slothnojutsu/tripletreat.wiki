@@ -13,14 +13,14 @@ The goal of this project is to analyze trends and predict success metrics for sh
 Source: Kaggle website: https://www.kaggle.com/datasets/anujagrwl16/top-rated-movie-list-from-tmdb?resource=download&select=movies.csv this dataset includes metadata for shows and movies, such as title, release date, popularity, and user ratings. The data was initially collected for research and analysis of media trends, providing numerical and categorical features for exploratory and predictive tasks.
 
 Key Features:
-> Numerical:
-> > popularity: A measure of the show's overall popularity.
-> > vote_average: Average user rating on a numeric scale.
-> > vote_count: Number of user votes or ratings.
+> > Numerical:
+> popularity: A measure of the show's overall popularity.
+> vote_average: Average user rating on a numeric scale.
+> vote_count: Number of user votes or ratings.
 > Categorical:
-> > name: Title of the show.
-> > first_air_date: Release date (to be transformed into a year for analysis).
-> > overview: A textual summary of the show (can be used for optional NLP-based insights).
+> name: Title of the show.
+> first_air_date: Release date (to be transformed into a year for analysis).
+> overview: A textual summary of the show (can be used for optional NLP-based insights).
 
 Dataset Location:
 Hosted in the /datasets folder of the project’s GitHub repository.

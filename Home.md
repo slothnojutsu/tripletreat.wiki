@@ -24,8 +24,8 @@ Categorical:
 * overview: A textual summary of the show (can be used for optional NLP-based insights).
 
 Dataset Location:
-Hosted in the /datasets folder of the project’s GitHub repository.
-Optionally, a backup link will be provided via Google Drive.
+Hosted in the /main folder of the GitHub.
+Optionally, a backup link will be provided via Google Drive on the colab.
 
 The TMDB Movie dataset is 1.38 MB and includes 4064 movies. It features information such as the title, rating, genre, director, cast, year, country, duration, and plot. Provided by IMDB, this dataset is used to analyze top-rated movies and predict ratings based on the available features.
 

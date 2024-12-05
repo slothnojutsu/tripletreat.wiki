@@ -1,7 +1,7 @@
 Welcome to the triplethreat wiki!
 
 # Project name
-Analyzing Movie Trends and Success with TMDB Data
+Analyzing TV Show Trends and Success with TMDB Data
 
 # Team info
 Theresa Katele (tkatele@angelo.edu), Aicha Ndir (andir@angelo.edu), Seoyoung Jung (sysilove1526@gmail.com) 
@@ -24,7 +24,7 @@ Categorical:
 * overview: A textual summary of the show (can be used for optional NLP-based insights).
 
 Dataset Location:
-Hosted in the /dataset folder of the GitHub: https://github.com/slothnojutsu/tripletreat/blob/40a697ecb04a300da1014999a99287b2e08ef946/movies.csv
+Hosted in the /dataset folder of the GitHub: movies.csv https://github.com/slothnojutsu/tripletreat/blob/40a697ecb04a300da1014999a99287b2e08ef946/movies.csv
 Optionally, a backup link will be provided via Google Drive on the colab.
 
 The TMDB Movie dataset is 1.38 MB and includes 4064 movies. It features information such as the title, rating, genre, director, cast, year, country, duration, and plot. Provided by IMDB, this dataset is used to analyze top-rated movies and predict ratings based on the available features.

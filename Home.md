@@ -27,7 +27,7 @@ Dataset Location:
 Hosted in the /dataset folder of the GitHub: movies.csv https://github.com/slothnojutsu/tripletreat/blob/40a697ecb04a300da1014999a99287b2e08ef946/movies.csv
 Optionally, a backup link will be provided via Google Drive on the colab.
 
-The TMDB Movie dataset is 1.38 MB and includes 4064 movies. It features information such as the title, rating, genre, director, cast, year, country, duration, and plot. Provided by IMDB, this dataset is used to analyze top-rated movies and predict ratings based on the available features.
+The TMDB Movie dataset is 1.38 MB and includes 4064 TV shows. It features information such as the title, rating, genre, director, cast, year, country, duration, and plot. Provided by IMDB, this dataset is used to analyze top-rated movies and predict ratings based on the available features.
 
 ### Key Features
 Ratings: User-provided ratings on a 1-5 star scale, representing the degree to which a user enjoyed a movie.
